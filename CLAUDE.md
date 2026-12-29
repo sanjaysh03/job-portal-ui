@@ -28,7 +28,7 @@ job-portal-ui/
 │   └── index.css         # Global styles (Tailwind imports)
 ├── eslint.config.js      # ESLint flat config
 ├── vite.config.js        # Vite configuration
-└── index.html            # HTML entry point
+└── index.html            # HTML entry point 
 ```
 
 **Where to look:**
@@ -147,3 +147,5 @@ Three roles with route protection via `ProtectedRoute` component:
 ### ESLint
 
 Flat config (`eslint.config.js`). The `no-unused-vars` rule ignores variables starting with uppercase or underscore (`varsIgnorePattern: '^[A-Z_]'`).
+
+### future use
