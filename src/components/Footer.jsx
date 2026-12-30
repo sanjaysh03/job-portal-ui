@@ -155,9 +155,17 @@ const Footer = () => {
               </a>
               <Link
                 to="/contact"
+                title="Facing a problem? Send a message to our admin team"
+                aria-label="Contact Us - facing a problem? Send a message to our admin team"
                 className="group relative hover:text-white transition-colors duration-300"
               >
                 <span className="relative z-10">Contact Us</span>
+                <span
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-xs rounded-md bg-gray-800 px-3 py-1.5 text-xs text-white shadow-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 z-20"
+                >
+                  Facing a problem? Send a message to our admin team
+                </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </Link>
             </div>
